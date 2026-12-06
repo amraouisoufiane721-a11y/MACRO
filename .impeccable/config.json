@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "instrument serif",
+        "createdAt": "2026-12-06T14:40:42.628Z",
+        "reason": "Deliberate display face chosen as this concept's creative direction (editorial serif for a light-studio identity). Not one of the flagged generic faces; hook's own suggestion for intentional use. Decided by the agent, not the user."
+      }
+    ]
+  }
+}
